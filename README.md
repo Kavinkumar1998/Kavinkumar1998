@@ -6,7 +6,7 @@
 
 I build reliable web products and intelligent systems that turn complex ideas into useful software.
 
-<a href="mailto:kavinkumar.k.dev@gmail.com"><img src="https://img.shields.io/badge/Email-kavinajith412%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="mailto:kavinkumar.k.dev@gmail.com"><img src="https://img.shields.io/badge/Email-kavinkumar.k.dev2%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://www.linkedin.com/in/kavinkumar-dev"><img src="https://img.shields.io/badge/LinkedIn-Kavin%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 </div>
@@ -59,12 +59,10 @@ I enjoy discussing full-stack architecture, ML-powered products, data pipelines,
 
 <div align="center">
 
-**[Connect with me on LinkedIn](https://www.linkedin.com/in/kavinkumar-dev)** · **[Send me an email](mailto:kavinkuma.k.dev@gmail.com)**
+**[Connect with me on LinkedIn](https://www.linkedin.com/in/kavinkumar-dev)** · **[Send me an email](mailto:kavinkumar.k.dev@gmail.com)**
 
 </div>
 
 
 
-#� �h�t�t�p�s�-�g�i�t�h�u�b�.�c�o�m�-�K�a�v�i�n�k�u�m�a�r�1�9�9�8�
-�
-�
+
