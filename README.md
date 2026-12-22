@@ -6,7 +6,7 @@
 
 I build reliable web products and intelligent systems that turn complex ideas into useful software.
 
-<a href="mailto:kavinkumar.k.dev@gmail.com"><img src="https://img.shields.io/badge/Email-kavinkumar.k.dev2%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="mailto:kavinkumar.k.dev@gmail.com"><img src="https://img.shields.io/badge/Email-kavinkumar.k.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://www.linkedin.com/in/kavinkumar-dev"><img src="https://img.shields.io/badge/LinkedIn-Kavin%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 </div>
